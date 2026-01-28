@@ -2,5 +2,24 @@ html {
   background-color: ghostwhite;
 }
 table {
+  border-collapse: collapse;
+  margin: auto;
+  width: 50%;
+  text-align: center;
   background-color: grey;
+  border: solid;
+}
+th {
+  border-bottom: solid;
+  border-right: solid;
+  border-width: 2px;
+}
+td {
+  border-top: dashed;
+  border-right: solid;
+  border-width: 2px;
+}
+p {
+  text-align: center;
+  font-size: 16px;
 }
